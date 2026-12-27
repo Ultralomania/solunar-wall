@@ -14,18 +14,32 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - Manualy / Automatically save the wallpapaer as background
 
 ## Structure
-- `src/main.rs`
-- `src/palette.rs`
-- `src/draw.rs`
-- `src/apply.rs`
-- `src/sky/`: sun, moon, stars
-- `src/scenes`: mountain, forest, city, village, dune, beach, water
+### `src/main.rs`: making of the image and saving it
+### `src/palette.rs`: choses colors based on the time of the day 
+### `src/draw.rs`: sahred color functions
+### `src/apply.rs`: sets the image as wallpaper
+### `src/sky/`: 
+- mod.rs
+- sun.rs: the sun position based on the time of the day
+- moon.rs: the moon position based in the time of the night (NOT REAL MOON POSITION perhaps later)
+- stars.rs: stars in the night
+### `src/scenes`
+- mod.rs
+- mountain.rs
+- forest.rs
+- city.rs
+- village.rs
+- dune.rs
+- beach.rs
+- water.rs
 
 ## Progress image
 ![wallpaper](test.png)
 
-## Questions:
-Libraries ? - image, chrono, rand
-Compatible with which desktops ? - seperate apply.rs file
-Scenes ? - Mountain, Forest, City, Village, Dune, Water, Underwater
-GUI layout and initial settings, auto recognize ?
+## TODO checklist
+- [ ] Figure out the sunrise crate -> offline, online
+- [ ] Sun position by time
+- [ ] Color palette by time
+- [ ] Moon position by time
+- [ ] Mountains
+- [ ] First batch of tests
