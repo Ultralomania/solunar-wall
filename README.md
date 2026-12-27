@@ -1,5 +1,9 @@
-# solunar-wall
-Wallpaper generator that changes your wallpaper as the day elapses. Scenery drawn by code.
+# Description
+Solunar-wall is a Rust desktop application that generates backgrounds and sets them as wallpaper. Images are generated through code with no premade images or AI being used.
+The generated backgrounds match the colors and the position of the sun and moon of the current time. 
+
+## Planned features
+#TODO
 
 ## Structure
 - `src/main.rs`
@@ -9,11 +13,8 @@ Wallpaper generator that changes your wallpaper as the day elapses. Scenery draw
 - `src/sky/`: sun, moon, stars
 - `src/scenes`: mountain, forest, city, village, dune, beach, water
 
-## Planned features
-#TODO
-
 ## Questions:
-Libraries ?
+Libraries ? - image, chrono, rand
 Compatible with which desktops ? - seperate apply.rs file
 Scenes ? - Mountain, Forest, City, Village, Dune, Water, Underwater
 GUI layout and initial settings, auto recognize ?
