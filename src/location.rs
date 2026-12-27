@@ -1,2 +1,36 @@
-//NEEDS to read a file when offline
-use std::fs;
+use std::{fs, result};
+
+pub fn location() -> Option<(f64, f64)> {
+    let time_zone = match iana_time_zone::get_timezone() {
+        Ok(result) => result,
+        Err(_) => {
+            return None;
+        }
+    };
+    let table = match fs::read_to_string("/usr/share/zoneinfo/zone.tab") {
+        Ok(result) => result,
+        Err(_) => {
+            return None;
+        }
+    };
+    find_zone(&table, &time_zone)
+}
+
+fn find_zone(table: &str, zone: &str) -> Option<(f64, f64)> {
+    for line in table.lines() {
+        let mut data = line.split('\t').skip(1);
+        let (Some(coordinates), Some(zone_name)) = (data.next(), data.next()) else {
+            continue;
+        };
+        if zone_name == zone {
+            let split = coordinates[1..].find(['+', '-'])? + 1;
+            let (lat, lon) = coordinates.split_at(split);
+            return Some((degrees_to_num(lat, 2)?, degrees_to_num(lon, 3)?));
+        }
+    }
+    None
+}
+
+fn degrees_to_num(text: &str, digits: usize) -> Option<f64> {
+    todo!();
+}
