@@ -18,6 +18,8 @@ The generated backgrounds match the colors and the position of the sun and moon 
 ### `src/palette.rs`: choses colors based on the time of the day 
 ### `src/draw.rs`: sahred color functions
 ### `src/apply.rs`: sets the image as wallpaper
+### `src/location.rs`:gives the location fully offline checking the timezone from the computer
+### `src/time.rs`: the sunrise and sunset times, to_hours function 
 ### `src/sky/`: 
 - mod.rs
 - sun.rs: the sun position based on the time of the day
