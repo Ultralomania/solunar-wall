@@ -21,6 +21,9 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - `src/sky/`: sun, moon, stars
 - `src/scenes`: mountain, forest, city, village, dune, beach, water
 
+## Progress image
+![wallpaper](test.png)
+
 ## Questions:
 Libraries ? - image, chrono, rand
 Compatible with which desktops ? - seperate apply.rs file
