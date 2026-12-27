@@ -38,7 +38,7 @@ The generated backgrounds match the colors and the position of the sun and moon 
 
 ## TODO checklist
 - [ ] Figure out the sunrise crate -> offline, online
-- [ ] Sun position by time
+- [x] Sun position by time
 - [ ] Color palette by time
 - [ ] Moon position by time
 - [ ] Mountains
