@@ -1,18 +1,8 @@
-use std::{fs, result};
+use std::fs;
 
 pub fn location() -> Option<(f64, f64)> {
-    let time_zone = match iana_time_zone::get_timezone() {
-        Ok(result) => result,
-        Err(_) => {
-            return None;
-        }
-    };
-    let table = match fs::read_to_string("/usr/share/zoneinfo/zone.tab") {
-        Ok(result) => result,
-        Err(_) => {
-            return None;
-        }
-    };
+    let time_zone = iana_time_zone::get_timezone().ok()?;
+    let table = fs::read_to_string("/usr/share/zoneinfo/zone.tab").ok()?;
     find_zone(&table, &time_zone)
 }
 
@@ -32,5 +22,8 @@ fn find_zone(table: &str, zone: &str) -> Option<(f64, f64)> {
 }
 
 fn degrees_to_num(text: &str, digits: usize) -> Option<f64> {
-    todo!();
+    let sign = if text.starts_with('+') { 1.0 } else { -1.0 };
+    let degrees: f64 = text.get(1..1 + digits)?.parse().ok()?;
+    let minutes: f64 = text.get(1 + digits..3 + digits)?.parse().ok()?;
+    Some(sign * (degrees + minutes / 60.0))
 }
