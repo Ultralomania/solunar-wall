@@ -1,5 +1,7 @@
 mod draw;
+mod location;
 mod sky;
+mod time;
 
 fn main() {
     // napomqnne za setwane na rezoluciq kum kraq na proekta
