@@ -10,7 +10,7 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - Colors for sunrise, day, sunset and night and in between
 - Regenerating version of a scene
 - Different parameters for each scene
-- GUI / --TUI--
+- GUI / ~~TUI~~
 - Manualy / Automatically save the wallpapaer as background
 
 ## Structure
