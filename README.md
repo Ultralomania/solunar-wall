@@ -46,7 +46,7 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - [x] Moon tests
 - [ ] Stars in the night
 - [ ] Stars test
-- [ ] Color palette by time
+- [x] Color palette by time
 - [ ] Color tests
 - [ ] Mountain
 - [ ] Mountain tests
