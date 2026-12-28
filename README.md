@@ -5,7 +5,7 @@ The generated backgrounds match the colors and the position of the sun and moon 
 ## Planned features
 - Scenes: mountain, forest, city, village, dune, beach, water
 - Sun that moves across the sky to show the time
-- Moon(with its current faze) that moves across the sky to show the time at night
+- Moon(with its current phase) that moves across the sky to show the time at night
 - Stars at night
 - Colors for sunrise, day, sunset and night and in between
 - Regenerating version of a scene
@@ -43,5 +43,5 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - [x] Sun position by time
 - [x] First batch of tests
 - [ ] Color palette by time
-- [ ] Moon position by time
+- [x] Moon position by time
 - [ ] Mountains
