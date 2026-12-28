@@ -52,3 +52,53 @@ pub fn draw_moon(image: &mut RgbImage, time: f32, sunrise: f32, sunset: f32, pha
         }
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn before_midnight_progress() {
+        assert_eq!(night_progress(20.0, 5.0, 19.0), Some(0.1));
+    }
+
+    #[test]
+    fn after_midnight_progress() {
+        assert_eq!(night_progress(1.0, 8.0, 18.0), Some(0.5));
+    }
+
+    #[test]
+    fn no_night_progress() {
+        assert_eq!(night_progress(10.0, 5.0, 20.0), None);
+    }
+
+    #[test]
+    fn moon_fases_2_4_8() {
+        let month = 29.53059;
+        assert_eq!(moon_phase(month / 2.0), 0.5);
+        assert_eq!(moon_phase(month / 4.0), 0.25);
+        assert_eq!(moon_phase(month / 8.0), 0.125);
+    }
+
+    #[test]
+    fn illuminated_half() {
+        assert!(is_illuminated(0.5, 0.0, 0.25));
+        assert!(!is_illuminated(-0.5, 0.0, 0.25));
+    }
+
+    #[test]
+    fn illuminated_circle() {
+        let mut image = RgbImage::new(200, 200);
+        draw_moon(&mut image, 0.0, 7.0, 17.0, 0.5);
+        // (100, 20)
+        assert_eq!(*image.get_pixel(145, 20), Rgb([200, 200, 200]));
+        assert_eq!(*image.get_pixel(145, 65), Rgb([0, 0, 0]));
+    }
+
+    #[test]
+    fn draw_moon_day() {
+        let mut image = RgbImage::new(200, 200);
+        draw_moon(&mut image, 12.0, 7.0, 17.0, 0.5);
+        assert_eq!(*image.get_pixel(100, 20), Rgb([0, 0, 0]));
+    }
+}

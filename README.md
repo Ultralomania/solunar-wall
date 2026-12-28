@@ -43,7 +43,7 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - [x] Sun position by time
 - [x] First batch of tests
 - [x] Moon position by time
-- [ ] Moon tests
+- [x] Moon tests
 - [ ] Stars in the night
 - [ ] Stars test
 - [ ] Color palette by time
