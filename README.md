@@ -3,14 +3,14 @@ Solunar-wall is a Rust desktop application that generates backgrounds and sets t
 The generated backgrounds match the colors and the position of the sun and moon of the current time. 
 
 ## Planned features
-- Scenes: mountain, forest, city, village, dune, beach, water
+- Scenes: mountain, ~~forest~~, city, ~~village~~, dune, beach, ~~water~~
 - Sun that moves across the sky to show the time
 - Moon(with its current phase) that moves across the sky to show the time at night
 - Stars at night
 - Colors for sunrise, day, sunset and night and in between
 - Regenerating version of a scene
 - Different parameters for each scene
-- GUI / ~~TUI~~
+- GUI / ~~TUI~~ / CLI
 - Manualy / Automatically save the wallpapaer as background
 
 ## Structure
@@ -28,12 +28,12 @@ The generated backgrounds match the colors and the position of the sun and moon 
 ### `src/scenes`
 - mod.rs
 - mountain.rs
-- forest.rs
+- ~~forest.rs~~
 - city.rs
-- village.rs
+- ~~village.rs~~
 - dune.rs
 - beach.rs
-- water.rs
+- ~~water.rs~~
 
 ## Progress image
 ![wallpaper](test.png)
@@ -42,6 +42,12 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - [x] Figure out the sunrise crate -> offline, online
 - [x] Sun position by time
 - [x] First batch of tests
-- [ ] Color palette by time
 - [x] Moon position by time
-- [ ] Mountains
+- [ ] Moon tests
+- [ ] Stars in the night
+- [ ] Stars test
+- [ ] Color palette by time
+- [ ] Color tests
+- [ ] Mountain
+- [ ] Mountain tests
+- [ ] Big demo test
