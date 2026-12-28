@@ -14,3 +14,5 @@ pub fn draw_sun(image: &mut RgbImage, time: f32, sunrise: f32, sunset: f32) {
 
     circle(image, x as i32, y as i32, 50, [200, 200, 200]);
 }
+
+// maybe make an extensive eye test with scenarios ?? later
