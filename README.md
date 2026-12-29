@@ -48,6 +48,18 @@ The generated backgrounds match the colors and the position of the sun and moon 
 - [x] Color tests
 - [x] Stars in the night
 - [x] Stars test
+- [ ] Dune
+- [ ] Dune tests
+- [ ] First demo test
+- [ ] Apply wallpaper automatically
 - [ ] Mountain
-- [ ] Mountain tests
-- [ ] Big demo test
+- [ ] Mountain test
+- [ ] Second demo test
+- [ ] Beach
+- [ ] Beach test
+- [ ] Third demo test
+- [ ] City
+- [ ] City test
+- [ ] Fourth demo test
+- [ ] Fix location Windows
+- [ ] Decide GUI/CLI
