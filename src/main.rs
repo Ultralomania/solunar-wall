@@ -20,6 +20,7 @@ fn main() {
     let new_moon: DateTime<Utc> = "2000-01-06T18:14:00Z".parse().expect("not real date");
     let days = (Utc::now() - new_moon).num_minutes() as f32 / 1440.0;
     let phase = moon_phase(days);
+    sky::stars::draw_stars(&mut image, time, sunrise, sunset, 15);
     sky::moon::draw_moon(&mut image, time, sunrise, sunset, phase);
     sky::sun::draw_sun(&mut image, time, sunrise, sunset);
 
