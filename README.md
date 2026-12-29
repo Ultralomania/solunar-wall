@@ -39,15 +39,6 @@ The generated backgrounds match the colors and the position of the sun and moon 
 ![wallpaper](test.png)
 
 ## TODO checklist
-- [x] Figure out the sunrise crate -> offline, online
-- [x] Sun position by time
-- [x] First batch of tests
-- [x] Moon position by time
-- [x] Moon tests
-- [x] Color palette by time
-- [x] Color tests
-- [x] Stars in the night
-- [x] Stars test
 - [ ] Dune
 - [ ] Dune tests
 - [ ] First demo test

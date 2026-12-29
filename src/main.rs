@@ -3,6 +3,7 @@ use chrono::{DateTime, Utc};
 mod draw;
 mod location;
 mod palette;
+mod scenes;
 mod sky;
 mod time;
 
@@ -23,6 +24,7 @@ fn main() {
     sky::stars::draw_stars(&mut image, time, sunrise, sunset, 15);
     sky::moon::draw_moon(&mut image, time, sunrise, sunset, phase);
     sky::sun::draw_sun(&mut image, time, sunrise, sunset);
+    scenes::dune::draw_dune(&mut image);
 
     image.save("test.png");
 }
